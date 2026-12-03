@@ -1,7 +1,7 @@
 # MatosDEX — téléchargements
 
-Les versions Windows de MatosDEX sont disponibles dans [Releases](../../releases/latest).
+[Télécharger la dernière version portable](../../releases/latest). Décompressez l’archive et lancez MatosDEX-portable.exe depuis un dossier accessible en écriture.
 
-Téléchargez l'installateur Windows `MatosDEX_…_x64-setup.exe` depuis la dernière version, puis lancez-le. L'application recherche ensuite les mises à jour disponibles au démarrage.
+Dans Paramètres, utilisez « Chercher une mise à jour » : l’application télécharge la nouvelle version, vérifie sa signature et propose de redémarrer.
 
-La base de photos et les fiches personnelles ne sont pas incluses. La comparaison d'images nécessite les fichiers du modèle SigLIP et ONNX Runtime, qui ne sont pas inclus dans cet installateur.
+La base de photos et le modèle SigLIP ne sont pas inclus.
