@@ -19,7 +19,7 @@ MatosDEX est une application Windows d'entraînement à la reconnaissance de mat
 
 ## Avec l'installateur : ajouter la base de photos
 
-L'installateur ne contient aucune photo. Pour en ajouter, importez une base exportée depuis une autre installation avec la fonction d'échange de base de l'application, ou placez un dossier `Images` à côté du programme. La comparaison d'images demande en plus les fichiers SigLIP et ONNX Runtime dans un dossier `siglip` à côté du programme.
+L'installateur ne contient aucune photo. Pour en ajouter, utilisez les boutons d'import et d'export de l'application pour partager les images et fiches : importez la base exportée depuis une autre installation, ou placez un dossier `Images` à côté du programme. La comparaison d'images demande en plus les fichiers SigLIP et ONNX Runtime dans un dossier `siglip` à côté du programme.
 
 ## Si Windows affiche un avertissement
 
